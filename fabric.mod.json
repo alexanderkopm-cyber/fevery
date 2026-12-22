@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fever-visual",
+  "version": "${version}",
+  "name": "Fever Visual",
+  "description": "Legal PvP visual enhancement mod",
+  "authors": ["Fever Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.fever.visual.FeverVisualClient"]
+  },
+  "mixins": ["fever-visual.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
